@@ -25,4 +25,18 @@ footer{background:#102b50;color:white;padding:22px 8%;display:flex;justify-conte
 input,textarea{width:100%;padding:11px;border:1px solid #aab5c4;border-radius:5px;font:inherit}
 input:focus,textarea:focus{outline:2px solid #176b87}
 #form-status{color:#176b50}
-@media(max-width:700px){header{flex-wrap:wrap}.menu-btn{display:block}nav{display:none;width:100%;flex-direction:column;gap:10px;padding-top:15px}nav.open{display:flex}.hero{padding:65px 7%}.cards{grid-template-columns:1fr}.section{padding:40px 7%}}
+
+@media(max-width:700px){
+header{flex-wrap:wrap}
+.menu-btn{display:block}
+nav{display:none;width:100%;flex-direction:column;gap:10px;padding-top:15px}
+nav.open{display:flex}
+.hero{padding:65px 7%}
+.cards{grid-template-columns:1fr}
+.section{padding:40px 7%}
+}
+
+img{
+max-width:100%;
+height:auto;
+}
